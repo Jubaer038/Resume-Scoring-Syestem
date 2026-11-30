@@ -1,0 +1,1 @@
+"""Deterministic resume scoring and evidence retrieval."""
